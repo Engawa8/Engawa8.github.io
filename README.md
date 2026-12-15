@@ -1,6 +1,6 @@
-# Engawa// Portfolio Website
+# あぶりEngawa Portfolio Website
 
-インディーゲーム開発者 Engawa// のポートフォリオサイトです。
+インディーゲーム開発者 あぶりEngawa のポートフォリオサイトです。
 
 ## 🚀 デプロイ方法（GitHub Pages）
 
@@ -173,4 +173,4 @@ Live Server 拡張機能を使用
 
 ## 📜 ライセンス
 
-© 2024 Engawa//. All rights reserved.
+© 2024 あぶりEngawa. All rights reserved.

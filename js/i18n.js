@@ -9,11 +9,14 @@ const I18n = (function () {
     // Translation dictionary for static text
     const translations = {
         ja: {
+            // Site
+            'site.name': 'あぶりEngawa',
             // Nav
             'nav.games': 'Games',
             'nav.illustrations': 'Illustrations',
             'nav.contact': 'Contact',
             // Hero
+            'hero.title': 'あぶりEngawa',
             'hero.subtitle': 'Indie Game Developer',
             'hero.catchphrase': '自分の中の「あったらいいな」を作ってます。',
             'hero.scroll': '下へスクロール',
@@ -32,16 +35,20 @@ const I18n = (function () {
             // Footer
             'footer.tagline': 'Indie Game Developer',
             'footer.policy': 'ポリシー・注意書き',
+            'footer.copyright': '© 2024 あぶりEngawa. All rights reserved.',
             // Loading
             'gallery.loading': 'イラストを読み込み中...',
             'games.loading': '作品を読み込み中...',
         },
         en: {
+            // Site
+            'site.name': 'Aburi Engawa',
             // Nav
             'nav.games': 'Games',
             'nav.illustrations': 'Illustrations',
             'nav.contact': 'Contact',
             // Hero
+            'hero.title': 'Aburi Engawa',
             'hero.subtitle': 'Indie Game Developer',
             'hero.catchphrase': 'Creating what I wish existed.',
             'hero.scroll': 'Scroll down',
@@ -60,6 +67,7 @@ const I18n = (function () {
             // Footer
             'footer.tagline': 'Indie Game Developer',
             'footer.policy': 'Policy & Notices',
+            'footer.copyright': '© 2024 Aburi Engawa. All rights reserved.',
             // Loading
             'gallery.loading': 'Loading illustrations...',
             'games.loading': 'Loading works...',
